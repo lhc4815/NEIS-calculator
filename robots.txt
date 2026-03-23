@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lhc4815.github.io/NEIS-calculator/sitemap.xml
